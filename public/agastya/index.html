@@ -16,25 +16,6 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Desineuron Labs. Build what comes next.">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://desineuron.in/agastya/#software",
-      "name": "Agastya",
-      "url": "https://desineuron.in/agastya/",
-      "description": "Agastya, formerly Velocity OS, helps premium real estate teams carry buyer requirements from the first conversation to a reviewed site-visit brief.",
-      "applicationCategory": "BusinessApplication",
-      "publisher": {
-        "@id": "https://desineuron.in/#organization"
-      },
-      "alternateName": "Velocity OS"
-    }
-  ]
-}
-</script>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <meta name="theme-color" content="#101017">
 <style>
@@ -59,6 +40,55 @@
   li, .faq > div { margin-bottom: 1rem; }
   footer { padding-block: 1.5rem 2.5rem; }
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://desineuron.in/#organization",
+      "name": "Desineuron Labs",
+      "url": "https://desineuron.in/",
+      "sameAs": [
+        "https://www.linkedin.com/company/desineuron-labs/"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://desineuron.in/agastya/#service",
+      "name": "Agastya",
+      "alternateName": "Velocity OS",
+      "url": "https://desineuron.in/agastya/",
+      "description": "Agastya, formerly Velocity OS, helps premium real estate teams carry buyer requirements from the first conversation to a reviewed site-visit brief.",
+      "provider": {
+        "@id": "https://desineuron.in/#organization"
+      },
+      "serviceType": "Real estate site-visit preparation and buyer-context handoff",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Premium real estate project and sales teams"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Desineuron Labs",
+          "item": "https://desineuron.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Agastya",
+          "item": "https://desineuron.in/agastya/"
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <header>
@@ -68,7 +98,10 @@
   </nav>
 </header>
 <main>
-  <h1>Agastya</h1>
+  <!-- Agastya breadcrumb -->
+<nav class="guide-breadcrumbs" aria-label="Breadcrumb"><a href="https://desineuron.in/">Desineuron Labs</a> <span aria-hidden="true">/</span> <span aria-current="page">Agastya</span></nav>
+<!-- /Agastya breadcrumb -->
+<h1>Agastya</h1>
   <p>Formerly Velocity OS</p>
   <p class="intro">Buyer requirements and site-visit briefs for premium real estate teams</p>
   <p>Agastya helps a sales lead carry a buyer’s stated preferences from the first conversation to the person conducting the site visit. The team can see what the buyer asked for, which property information supports it, and what still needs to be checked in person.</p>
@@ -107,6 +140,11 @@
       <span aria-hidden="true"> · </span><a href="https://www.linkedin.com/company/desineuron-labs/">Contact Desineuron Labs on LinkedIn</a>
     </div>
   </section>
+<!-- Agastya guides -->
+<section class="panel" aria-labelledby="resources"><h2 id="resources">Agastya guides and template</h2><ul><li><a href="/agastya/crm-coexistence/">How Agastya fits alongside a real estate CRM</a></li>
+<li><a href="/agastya/luxury-site-visit-brief-guide/">Site-visit brief guide for premium real estate teams</a></li>
+<li><a href="/agastya/site-visit-brief-template/">Real estate site-visit brief template</a></li></ul></section>
+<!-- /Agastya guides -->
 </main>
 <footer><a href="/">Desineuron Labs</a><a href="/#agastya">Agastya product story</a></footer>
 </body>

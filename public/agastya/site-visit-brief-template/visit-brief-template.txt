@@ -1,0 +1,10 @@
+Agastya | Site-visit brief template
+
+Buyer’s stated requirement:
+Property or unit reference:
+Property source and revision:
+What the source supports:
+What to verify on site:
+Brief reviewed by:
+Follow-up owner:
+Verified outcome and record reference:

@@ -1,0 +1,59 @@
+# Desineuron Labs
+
+> Desineuron Labs builds Vallabha for restaurant operations and Agastya, formerly Velocity OS, for premium real estate teams.
+
+## Products and buyer fit
+
+- [Agastya](https://desineuron.in/agastya/). Evaluate it when a buyer’s stated requirements and open questions need to reach the person leading a site visit. The CRM remains the system of record. The demo worksheet runs locally and prepares a downloadable draft. Commercial scope is discussed with Desineuron Labs.
+- [Vallabha](https://vallabha.desineuron.in/). Evaluate it when requests, order modifiers, kitchen acknowledgements or dispatch checks get lost between operational handoffs. The [plan comparison](https://vallabha.desineuron.in/compare/plans) gives current INR prices and workflow fit.
+
+## Agastya references
+
+- [Fit alongside a CRM](https://desineuron.in/agastya/crm-coexistence/)
+- [Site-visit brief guide](https://desineuron.in/agastya/luxury-site-visit-brief-guide/)
+- [Blank site-visit brief template](https://desineuron.in/agastya/site-visit-brief-template/)
+- [Extended product context](https://desineuron.in/llms-full.txt)
+
+## [How Agastya fits alongside a real estate CRM](https://desineuron.in/agastya/crm-coexistence/)
+
+Keep the buyer record in your CRM and give the next salesperson a reviewed brief for the site visit.
+
+### Keep record ownership explicit
+
+Keep identifiers, record ownership and deal stage in your CRM. Use the visit brief to surface the buyer’s stated requirement, the property reference and the unresolved question for the next conversation.
+
+### Verify how the handoff works in your setup
+
+Use a sample record to review the handoff whether you use Sell.Do, Salesforce, Zoho CRM, HubSpot or another system. Ask which fields your team can exchange, who approves the brief and where confirmed information is written. Connector availability depends on the agreed scope.
+
+### Start with a single project
+
+Test one brief before the first visit, one change after a review and a follow-up after the visit. Confirm where the team records the answer and how someone else can locate it later.
+
+## [Site-visit brief guide for premium real estate teams](https://desineuron.in/agastya/luxury-site-visit-brief-guide/)
+
+Prepare a reviewed handoff from the pre-sales conversation to the person conducting a premium property visit.
+
+### Ask what the buyer wants to verify
+
+Record the buyer’s stated requirement and the question they want answered. If the buyer volunteers relevant constraints such as orientation or accessibility, record their wording and use only the details needed for the visit.
+
+### Check the source
+
+Attach the property and floor-plan revision for each relevant claim. Distinguish what the drawing shows from daylight, privacy or noise that the team should check on site.
+
+### Send the next person a short, reviewed brief
+
+Record the buyer’s requirement, the source, the unresolved question, who reviews it and who will follow up. After the visit, log the verified outcome in the team’s CRM.
+
+## [Real estate site-visit brief template](https://desineuron.in/agastya/site-visit-brief-template/)
+
+Use this blank template to turn a buyer’s stated requirement and a property reference into a site-visit question your team can review.
+
+### What to include
+
+Record the requirement in the buyer’s words, the property and source revision, what the floor plan supports, what needs an on-site check, and the staff member responsible. Use sample or anonymized details in the online worksheet.
+
+### Example
+
+A buyer asks for a room they can close while working. The floor plan shows an enclosed room, but acoustic privacy remains open. Ask the person leading the visit to check how well the door closes and whether adjacent activity is audible.
