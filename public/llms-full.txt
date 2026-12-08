@@ -61,3 +61,4 @@ A buyer asks for a room they can close while working. The floor plan shows an en
 ## Editorial library
 
 - [Agastya blog](https://desineuron.in/agastya/blog/). Practical examples for premium real estate teams preparing site visits, reviewing property references and passing buyer context between people.
+- [Desineuron Labs resources](https://desineuron.in/resources/). Public guides and tools from Vallabha and Agastya.
