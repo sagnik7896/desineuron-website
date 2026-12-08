@@ -13,3 +13,7 @@
 - [Site-visit brief guide](https://desineuron.in/agastya/luxury-site-visit-brief-guide/)
 - [Blank site-visit brief template](https://desineuron.in/agastya/site-visit-brief-template/)
 - [Extended product context](https://desineuron.in/llms-full.txt)
+
+## Editorial library
+
+- [Agastya blog](https://desineuron.in/agastya/blog/). Practical examples for premium real estate teams preparing site visits, reviewing property references and passing buyer context between people.

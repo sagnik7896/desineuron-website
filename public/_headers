@@ -4,3 +4,7 @@
 /llms-full.txt
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: public, max-age=3600
+/assets/blog-motion.v1.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/blog-motion.v1.js
+  Cache-Control: public, max-age=31536000, immutable

@@ -57,3 +57,7 @@ Record the requirement in the buyer’s words, the property and source revision,
 ### Example
 
 A buyer asks for a room they can close while working. The floor plan shows an enclosed room, but acoustic privacy remains open. Ask the person leading the visit to check how well the door closes and whether adjacent activity is audible.
+
+## Editorial library
+
+- [Agastya blog](https://desineuron.in/agastya/blog/). Practical examples for premium real estate teams preparing site visits, reviewing property references and passing buyer context between people.
