@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { onRequestGet, onRequestPost } from '../functions/api/ai-enquiry.js';
 
 const env = { ZOHO_CLIENT_ID: 'id', ZOHO_CLIENT_SECRET: 'secret', ZOHO_REFRESH_TOKEN: 'refresh',
-  ZOHO_ACCOUNT_ID: '123', ZOHO_FROM_ADDRESS: 'sender@example.com', ZOHO_REGION: 'in' };
+  ZOHO_ACCOUNT_ID: '123', ZOHO_FROM_ADDRESS: 'sender@example.com', ZOHO_REGION: 'in', AI_ENQUIRY_TO_ADDRESS: 'inbox@example.com' };
 const data = { email: 'user@example.com', service: 'custom-ai', message: 'A custom model for our team.', website: '' };
 function request(ip, body = data, extra = {}) {
   return new Request('https://example.com/api/ai-enquiry', {
@@ -15,6 +15,7 @@ function request(ip, body = data, extra = {}) {
 test('GET only reports configuration, not credentials', async () => {
   assert.deepEqual(await onRequestGet({ env }).json(), { available: true });
   assert.deepEqual(await onRequestGet({ env: {} }).json(), { available: false });
+  assert.deepEqual(await onRequestGet({ env: { ...env, AI_ENQUIRY_TO_ADDRESS: '' } }).json(), { available: false });
   assert.deepEqual(await onRequestGet({ env: { ...env, ZOHO_REGION: 'evil.test' } }).json(), { available: false });
 });
 
@@ -34,7 +35,7 @@ test('POST provider and validation cases with no network', async () => {
     assert.equal(calls[0][0], 'https://accounts.zoho.in/oauth/v2/token');
     assert.equal(calls[1][0], 'https://mail.zoho.in/api/accounts/123/messages');
     assert.deepEqual(JSON.parse(calls[1][1].body), { fromAddress: 'sender@example.com',
-      toAddress: 'sagnik@desineuron.in', subject: 'New AI enquiry', mailFormat: 'plaintext',
+      toAddress: 'inbox@example.com', subject: 'New AI enquiry', mailFormat: 'plaintext',
       content: `Service: custom-ai\nEmail: user@example.com\n\n${data.message}` });
     reject = true;
     result = await onRequestPost({ request: request('2'), env });

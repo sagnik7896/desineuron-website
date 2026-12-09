@@ -9,7 +9,7 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="/assets/editorial-library.v1.css">
   <link rel="stylesheet" href="/assets/ai-enquiry.v1.css">
-  <script src="/assets/ai-enquiry.v1.js" defer></script>
+  <script src="/assets/ai-enquiry.v2.js" defer></script>
 </head>
 <body class="ed ed--labs">
   <a class="ed-skip" href="#main">Skip to content</a>
@@ -57,10 +57,7 @@
         <button id="ai-send" type="submit" disabled>Send enquiry <span aria-hidden="true">↗</span></button>
       </form>
       <p id="ai-status" class="ai-status" role="status" aria-atomic="true" tabindex="-1"></p>
-      <div id="ai-email-option" class="ai-direct">
-        <p id="ai-email-note">Email us the service you’re interested in and a short project brief. Leave out sensitive information.</p>
-        <a href="mailto:sagnik@desineuron.in"><span class="ai-mail-icon" aria-hidden="true">↗</span> <span>sagnik@desineuron.in</span></a>
-      </div>
+      <noscript><p class="ai-help">Enable JavaScript to send an enquiry.</p></noscript>
     </section>
   </main>
 </body>

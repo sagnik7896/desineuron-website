@@ -13,10 +13,11 @@ const fail = (status) => response({ success: false }, status);
 
 function config(env) {
   const region = env.ZOHO_REGION || 'com';
-  const values = ['ZOHO_CLIENT_ID', 'ZOHO_CLIENT_SECRET', 'ZOHO_REFRESH_TOKEN', 'ZOHO_ACCOUNT_ID', 'ZOHO_FROM_ADDRESS'];
+  const email = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
+  const values = ['ZOHO_CLIENT_ID', 'ZOHO_CLIENT_SECRET', 'ZOHO_REFRESH_TOKEN', 'ZOHO_ACCOUNT_ID', 'ZOHO_FROM_ADDRESS', 'AI_ENQUIRY_TO_ADDRESS'];
   if (!REGIONS.has(region) || values.some(key => typeof env[key] !== 'string' || !env[key].trim()) ||
       !/^\d+$/.test(env.ZOHO_ACCOUNT_ID) ||
-      !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(env.ZOHO_FROM_ADDRESS)) return null;
+      !email.test(env.ZOHO_FROM_ADDRESS) || !email.test(env.AI_ENQUIRY_TO_ADDRESS)) return null;
   return { region };
 }
 
@@ -92,7 +93,7 @@ export async function onRequestPost({ request, env }) {
       headers: { 'Content-Type': 'application/json', Authorization: `Zoho-oauthtoken ${token.access_token}` },
       body: JSON.stringify({
         fromAddress: env.ZOHO_FROM_ADDRESS,
-        toAddress: 'sagnik@desineuron.in',
+        toAddress: env.AI_ENQUIRY_TO_ADDRESS,
         subject: 'New AI enquiry',
         mailFormat: 'plaintext',
         content: `Service: ${input.service}\nEmail: ${input.email}\n\n${input.message}`,

@@ -7,11 +7,9 @@
   const message = document.getElementById('ai-message');
   const send = document.getElementById('ai-send');
   const status = document.getElementById('ai-status');
-  const emailOption = document.getElementById('ai-email-option');
-  const emailNote = document.getElementById('ai-email-note');
   const services = [...fields.querySelectorAll('input[name="service"]')];
-  const unavailable = 'Form email delivery is not available.';
-  const unconfirmed = 'We couldn’t confirm delivery. This page won’t resend your request. If you email us, mention that you tried the form.';
+  const unavailable = 'The enquiry form is temporarily unavailable.';
+  const unconfirmed = 'We couldn’t confirm that your enquiry was sent.';
   let state = 'checking';
 
   async function request(options, timeout, consume) {
@@ -88,16 +86,15 @@
         fields.disabled = true;
         send.disabled = true;
         form.hidden = true;
-        emailOption.hidden = true;
-        status.textContent = 'Your enquiry was sent to sagnik@desineuron.in.';
+        status.textContent = 'Your enquiry was sent.';
         status.focus();
       } else if (result.code === 503) {
-        leaveUnconfirmed(`${unavailable} Your brief is still here. You can email us directly.`);
+        leaveUnconfirmed(`${unavailable} Your brief is still here.`);
       } else if (result.code >= 400 && result.code < 500) {
         state = 'ready';
         lockInputs(false);
         status.textContent = result.code === 429
-          ? 'Too many requests. Your brief is still here. Try again later or email us directly.'
+          ? 'Too many requests. Your brief is still here. Try again later.'
           : 'The form did not accept this enquiry. Check your details or email us directly.';
       } else {
         leaveUnconfirmed(unconfirmed);
@@ -118,7 +115,6 @@
     }
     state = 'ready';
     status.textContent = '';
-    emailNote.textContent = 'Prefer email?';
     fields.disabled = false;
     send.disabled = false;
     form.hidden = false;
