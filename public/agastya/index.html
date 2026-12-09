@@ -18,28 +18,6 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
 <meta name="theme-color" content="#101017">
-<style>
-  :root { color-scheme: dark; font: 100%/1.6 system-ui, sans-serif; background: #101017; color: #f4effa; }
-  * { box-sizing: border-box; }
-  body { margin: 0; }
-  header, main, footer { max-width: 68rem; margin-inline: auto; padding-inline: clamp(1.25rem, 5vw, 4rem); }
-  header { padding-block: 1.4rem; }
-  nav, footer { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
-  a { color: #e0bbff; text-underline-offset: .2em; }
-  a:focus-visible { outline: 2px solid #e0bbff; outline-offset: 4px; }
-  main { padding-block: clamp(2rem, 7vw, 5rem); }
-  h1, h2, h3, p { margin-block: 0 .7rem; }
-  h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; letter-spacing: -.06em; }
-  h2 { font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.25; }
-  h3 { font-size: 1.15rem; }
-  p, li { max-width: 65ch; }
-  .intro { font-size: clamp(1.1rem, 3vw, 1.5rem); max-width: 44ch; }
-  .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-block: 1.5rem; }
-  .primary { border-radius: .25rem; background: #e0bbff; color: #211034; font-weight: 650; padding: .65rem 1rem; text-decoration: none; }
-  .panel { margin-top: 2.75rem; padding-top: 1.5rem; border-top: 1px solid #463751; }
-  li, .faq > div { margin-bottom: 1rem; }
-  footer { padding-block: 1.5rem 2.5rem; }
-</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,66 +67,34 @@
   ]
 }
 </script>
+<link rel="stylesheet" href="/assets/editorial-library.v1.css">
 </head>
-<body>
-<header>
-  <nav aria-label="Company and products">
-    <a href="/">Desineuron Labs</a>
-    <a href="https://vallabha.desineuron.in/">Vallabha</a>
-  </nav>
-</header>
-<main>
-  <!-- Agastya breadcrumb -->
-<nav class="guide-breadcrumbs" aria-label="Breadcrumb"><a href="https://desineuron.in/">Desineuron Labs</a> <span aria-hidden="true">/</span> <span aria-current="page">Agastya</span></nav>
-<!-- /Agastya breadcrumb -->
-<h1>Agastya</h1>
-  <p>Formerly Velocity OS</p>
-  <p class="intro">Buyer requirements and site-visit briefs for premium real estate teams</p>
-  <p>Agastya helps a sales lead carry a buyer’s stated preferences from the first conversation to the person conducting the site visit. The team can see what the buyer asked for, which property information supports it, and what still needs to be checked in person.</p>
-  <div class="actions">
-    <a class="primary" href="/#enquire-agastya">Prepare a demo brief</a>
-    <a href="/#agastya-workflow">See the walkthrough</a>
-  </div>
-
-  <section class="panel" aria-labelledby="workflow">
-    <h2 id="workflow">From buyer conversation to site visit</h2>
-    <ol>
-      <li><strong>Capture the requirement.</strong> Keep the buyer’s own words with the source of the note, such as their request for a room they can close for work.</li>
-      <li><strong>Check the property reference.</strong> Record the drawing or floor-plan revision. A plan may show an enclosed room, while acoustic privacy still needs an on-site check.</li>
-      <li><strong>Review the visit brief.</strong> Give the person leading the visit the buyer’s requirement, the property reference and the question they need to resolve.</li>
-    </ol>
-  </section>
-
-  <section class="panel faq" aria-labelledby="questions">
-    <h2 id="questions">Questions from property teams</h2>
-    <div>
-      <h3>Is Agastya the same product as Velocity OS?</h3>
-      <p>Yes. Agastya is the public name for the product previously known as Velocity OS.</p>
-    </div>
-    <div>
-      <h3>Who is Agastya for?</h3>
-      <p>Agastya is designed for premium real estate project and sales teams that hand off buyer requirements between conversations and site visits.</p>
-    </div>
-    <div>
-      <h3>How does it fit with our CRM?</h3>
-      <p>Your CRM stays the system of record. Agastya’s proposed workflow gives the team a brief to review and leaves the next decision with the team.</p>
-    </div>
-    <div>
-      <h3>How can I prepare for an early-access demo?</h3>
-      <p>Choose one handoff from your project and describe what the demo should show. The worksheet prepares a draft you can review and download on your device.</p>
-      <a href="/#enquire-agastya">Open the demo worksheet</a>
-      <span aria-hidden="true"> · </span><a href="https://www.linkedin.com/company/desineuron-labs/">Contact Desineuron Labs on LinkedIn</a>
-    </div>
-  </section>
-<!-- Agastya guides -->
-<section class="panel" aria-labelledby="resources"><h2 id="resources">Agastya guides and template</h2><ul><li><a href="/agastya/crm-coexistence/">How Agastya fits alongside a real estate CRM</a></li>
-<li><a href="/agastya/luxury-site-visit-brief-guide/">Site-visit brief guide for premium real estate teams</a></li>
-<li><a href="/agastya/site-visit-brief-template/">Real estate site-visit brief template</a></li></ul></section>
-<!-- /Agastya guides -->
-<!-- Editorial library link -->
-<section class="panel"><h2><a href="/agastya/blog/">Agastya blog</a></h2><p>Walk through practical handoffs for buyers, project sales and site-visit teams.</p></section>
-<!-- /Editorial library link -->
+<body class="ed ed--agastya">
+<a class="ed-skip" href="#main">Skip to content</a>
+<header id="top" class="ed-mast ed-night"><div class="ed-shell ed-mast-inner"><a class="ed-brand ed-brand--product" href="/agastya/"><img src="/assets/agastya-pixel-wordmark.v1.svg" width="116" height="26" alt="Agastya"></a><nav class="ed-nav" aria-label="Primary"><a href="/agastya/blog/">Library</a><a href="/agastya/" aria-current="page">Agastya overview</a><a href="/resources/">Labs resources</a></nav></div></header>
+<main id="main" tabindex="-1">
+<div class="ed-night"><div class="ed-shell"><nav class="ed-crumbs" aria-label="Breadcrumb"><a href="/">Desineuron Labs</a><span aria-hidden="true">/</span><span aria-current="page">Agastya</span></nav>
+<div class="ed-hero ed-hero--split"><div><p class="ed-kicker ed-kicker--mark">Formerly Velocity OS</p><h1 class="ed-title">Agastya</h1><p class="ed-deck">Buyer requirements and site-visit briefs for premium real estate teams</p><p>Agastya helps a sales lead carry a buyer’s stated preferences from the first conversation to the person conducting the site visit. The team can see what the buyer asked for, which property information supports it, and what still needs to be checked in person.</p><div class="ed-actions"><a href="/#enquire-agastya" class="ed-button">Prepare a demo brief <span aria-hidden="true">↗</span></a><a href="/#agastya-workflow">See the walkthrough <span aria-hidden="true">↗</span></a></div></div><figure class="ed-plate"><img src="/assets/agastya-brief.v1.svg" width="600" height="350" alt="A property plan and an annotated site-visit brief that turns a buyer’s concern into a question about noise."><figcaption><span>Illustrated workflow</span>Property reference → on-site question</figcaption></figure></div></div></div>
+<section class="ed-feature" aria-label="Featured resources"><div class="ed-shell ed-feature-inner">
+<a href="/agastya/blog/"><span class="ed-kicker">Start here</span><strong class="ed-row-label">Explore the Agastya library</strong> <span class="ed-arrow" aria-hidden="true">↗</span><span class="ed-row-desc">Practical examples for preparing and following up on site visits.</span></a>
+<a href="/agastya/site-visit-brief-template/"><span class="ed-kicker">Featured template</span><strong class="ed-row-label">Use the brief template</strong> <span class="ed-arrow" aria-hidden="true">↗</span><span class="ed-row-desc">Bring one buyer requirement, a property reference and a question for the visit.</span></a>
+</div></section>
+<div class="ed-shell ed-index"><nav class="ed-jump" aria-label="On this page"><span class="ed-kicker">On this page</span><a href="#workflow">Workflow</a><a href="#resources">Guides and template</a><a href="#questions">Questions</a></nav><section class="ed-group" aria-labelledby="workflow"><div><p class="ed-kicker">01 / The handoff</p><h2 id="workflow">From buyer conversation to site visit</h2></div><ol class="ed-steps">
+<li><strong>Capture the requirement.</strong> Keep the buyer’s own words with the source of the note, such as their request for a room they can close for work.</li>
+<li><strong>Check the property reference.</strong> Record the drawing or floor-plan revision. A plan may show an enclosed room, while acoustic privacy still needs an on-site check.</li>
+<li><strong>Review the visit brief.</strong> Give the person leading the visit the buyer’s requirement, the property reference and the question they need to resolve.</li>
+</ol></section><section class="ed-group" aria-labelledby="resources"><div><p class="ed-kicker">02 / Library</p><h2 id="resources">Agastya guides and template</h2></div>
+<ul class="ed-rows">
+<li><a href="/agastya/crm-coexistence/"><span class="ed-row-label">How Agastya fits alongside a real estate CRM</span><span class="ed-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="/agastya/luxury-site-visit-brief-guide/"><span class="ed-row-label">Site-visit brief guide for premium real estate teams</span><span class="ed-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="/agastya/site-visit-brief-template/"><span class="ed-row-label">Real estate site-visit brief template</span><span class="ed-arrow" aria-hidden="true">↗</span></a></li>
+<li><a href="/agastya/blog/"><span class="ed-row-label">Agastya blog</span><span class="ed-arrow" aria-hidden="true">↗</span><p class="ed-row-desc">Walk through practical handoffs for buyers, project sales and site-visit teams.</p></a></li>
+</ul>
+</section><section class="ed-group" aria-labelledby="questions"><div><p class="ed-kicker">03 / FAQ</p><h2 id="questions">Questions from property teams</h2></div><div class="ed-faq"><details><summary>Is Agastya the same product as Velocity OS?</summary><p>Yes. Agastya is the public name for the product previously known as Velocity OS.</p></details>
+<details><summary>Who is Agastya for?</summary><p>Agastya is designed for premium real estate project and sales teams that hand off buyer requirements between conversations and site visits.</p></details>
+<details><summary>How does it fit with our CRM?</summary><p>Your CRM stays the system of record. Agastya’s proposed workflow gives the team a brief to review and leaves the next decision with the team.</p></details>
+<details><summary>How can I prepare for an early-access demo?</summary><p>Choose one handoff from your project and describe what the demo should show. The worksheet prepares a draft you can review and download on your device.</p><div><a href="/#enquire-agastya">Open the demo worksheet</a><a href="https://www.linkedin.com/company/desineuron-labs/">Contact Desineuron Labs on LinkedIn</a></div></details></div></section></div>
 </main>
-<footer><a href="/">Desineuron Labs</a><a href="/#agastya">Agastya product story</a></footer>
+<footer class="ed-footer ed-foot--agastya"><div class="ed-shell"><div class="ed-foot-main"><div><a class="ed-brand ed-brand--product" href="/agastya/"><img src="/assets/agastya-pixel-wordmark.v1.svg" width="116" height="26" alt="Agastya"></a><p>Guides, examples and tools from Desineuron Labs.</p></div><div><p class="ed-kicker">Explore</p><nav class="ed-foot-nav" aria-label="Resources and products"><a href="/agastya/blog/">Agastya library</a><a href="/agastya/">Agastya overview</a><a href="/#agastya">Agastya product story</a><a href="/resources/">Labs resources</a><a href="/#enquire-agastya">Prepare a demo brief</a></nav></div><div><p class="ed-kicker">Follow the Labs</p><nav class="ed-foot-nav" aria-label="Desineuron Labs social links"><a href="https://www.linkedin.com/company/desineuron-labs/">LinkedIn</a><a href="https://www.youtube.com/@RealSagnik">YouTube</a><a href="https://x.com/desi_neuron">X</a></nav></div></div><div class="ed-foot-end"><a class="ed-brand" href="/"><img src="/assets/labs-monogram.v1.svg" width="34" height="23" alt=""><span>Desineuron <span>Labs</span></span></a><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div></div></footer>
 </body>
 </html>

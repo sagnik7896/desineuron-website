@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#e0c7ff" stroke-opacity=".19"/>
+    </pattern>
+    <pattern id="room" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V6" stroke="#a069e5" stroke-opacity=".53"/>
+    </pattern>
+  </defs>
+  <path fill="#34264e" d="M0 0h600v350H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v350H0z"/>
+  <path d="M25 46h550m-550 274h550" stroke="#bca0e1" opacity=".72"/>
+  <g fill="#eedcff" font-family="monospace" font-size="13" letter-spacing="2">
+    <text x="25" y="32">SITE-VISIT HANDOFF</text><text x="575" y="32" text-anchor="end">AGASTYA</text>
+  </g>
+  <g transform="rotate(-5 207 182)">
+    <path d="M54 97h306v160H54z" fill="#493665" stroke="#9779c1"/>
+    <path d="M63 86h306v160H63z" fill="#d6bced" stroke="#35214e" stroke-width="2"/>
+    <g fill="none" stroke="#553574">
+      <path stroke-width="3" d="M84 114h253v108h-94m-23 0H84V114m87 0v49h-26m-23 0H84m87 0v58m70-107v52h96"/>
+      <path d="M122 163v23a23 23 0 0 0 23-23m98 59v-23a23 23 0 0 0-23 23"/>
+      <path d="M84 104v-8m87 8v-8m70 8v-8m96 8v-8M84 100h253m-253 133v7m87-7v7m-87-4h87" opacity=".65"/>
+      <path d="M253 122h74v35h-74z" fill="url(#room)" stroke="#7550a6" stroke-dasharray="4 3"/>
+      <path d="M187 132h35v18h-35zm7 45h29v31h-29zm66 5h60v25h-60z" opacity=".5"/>
+    </g>
+    <circle cx="290" cy="139" r="13" fill="#56327c"/>
+    <text x="290" y="144" fill="#f7e7ff" text-anchor="middle" font-family="monospace" font-size="15">?</text>
+  </g>
+  <path d="M318 131h36l20 26h37" fill="none" stroke="#e3c8ff" stroke-width="1.8" stroke-dasharray="4 4"/>
+  <g transform="rotate(7 460 190)">
+    <path d="M394 110h141l17 16v129H394z" fill="#f4e9fd" stroke="#3b2359" stroke-width="2"/>
+    <path d="M535 110v16h17m-146 21h133m-133 53h133m-133 31h100" stroke="#79549f" fill="none"/>
+    <g fill="#432761" font-family="monospace">
+      <text x="406" y="138" font-size="13" letter-spacing="1.3">VISIT BRIEF</text>
+      <text x="406" y="175" font-size="16" font-weight="bold">A room I can</text>
+      <text x="406" y="193" font-size="16" font-weight="bold">close for work</text>
+      <text x="406" y="222" font-size="14">Check noise</text>
+    </g>
+  </g>
+  <g fill="#eedcff" font-family="monospace" font-size="13" letter-spacing="1.1">
+    <text x="28" y="307">01 / PROPERTY REFERENCE</text><text x="356" y="307">02 / ON-SITE QUESTION</text>
+  </g>
+</svg>

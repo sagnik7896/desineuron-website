@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#fbc0a7" stroke-opacity=".15"/>
+    </pattern>
+    <pattern id="pass" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V5" stroke="#ffab98" stroke-opacity=".4"/>
+    </pattern>
+  </defs>
+  <path fill="#56252d" d="M0 0h600v350H0z"/>
+  <path fill="url(#grid)" d="M0 0h600v350H0z"/>
+  <circle cx="478" cy="189" r="155" fill="#883541" opacity=".62"/>
+  <path d="M25 46h550m-550 274h550" stroke="#ffab98" opacity=".65"/>
+  <g fill="#ffd3bd" font-family="monospace" font-size="13" letter-spacing="2">
+    <text x="25" y="32">ORDER HANDOFF</text><text x="575" y="32" text-anchor="end">VALLABHA</text>
+  </g>
+  <path d="M49 89h253" stroke="#ffad98" stroke-width="3"/>
+  <g transform="rotate(-8 120 181)">
+    <path d="M59 98h124v158l-11-6-11 6-11-6-11 6-11-6-11 6-11-6-11 6-11-6-11 6-14-6z" fill="#d69080" stroke="#54232c" stroke-width="2"/>
+    <path d="M73 125h96m-96 31h96m-96 16h62m-62 16h84m-84 16h42m-42 25h96" stroke="#6a3039" opacity=".78"/>
+  </g>
+  <g transform="rotate(7 208 183)">
+    <path d="M130 95h161v174l-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-10-6-10 6-21-6z" fill="#f8e9d6" stroke="#552633" stroke-width="2"/>
+    <rect x="175" y="87" width="70" height="17" fill="#ee8778"/>
+    <g fill="#552633" font-family="monospace">
+      <text x="146" y="127" font-size="13" letter-spacing="1.5">GRILL / T07</text>
+      <text x="146" y="161" font-size="19" font-weight="bold">Paneer tikka</text>
+      <text x="153" y="192" font-size="16" font-weight="bold">No onion</text>
+      <text x="171" y="234" font-size="14">Accepted</text>
+    </g>
+    <path d="M146 136h129m-129 74h129" stroke="#552633" opacity=".4"/>
+    <path d="M146 174h112v24H146z" fill="none" stroke="#a34449" stroke-width="1.5"/>
+    <path d="m149 229 5 5 10-13" stroke="#a34449" stroke-width="2.5" fill="none"/>
+  </g>
+  <path d="M304 183h56m-8-6 8 6-8 6" fill="none" stroke="#ffd3bd" stroke-width="2"/>
+  <g fill="none" stroke="#ffaf9d">
+    <circle cx="456" cy="182" r="87" stroke-width="2"/>
+    <circle cx="456" cy="182" r="70" stroke-width="1.5"/>
+    <circle cx="456" cy="182" r="59" stroke-dasharray="2 4"/>
+    <path fill="url(#pass)" d="M410 165q19-21 65-23 17 20 17 53-30 29-67 21-15-13-15-51z"/>
+    <path d="M395 104v-8h-8m131 8v-8h8m-131 164v8h-8m131-8v8h8"/>
+  </g>
+  <circle cx="491" cy="217" r="20" fill="#f8e9d6"/>
+  <path d="m482 217 6 6 12-13" stroke="#81333c" stroke-width="3" fill="none"/>
+  <g fill="#ffd3bd" font-family="monospace" font-size="13" letter-spacing="1.1">
+    <text x="28" y="307">01 / TICKET</text><text x="337" y="307">02 / CHECK AT THE PASS</text>
+  </g>
+</svg>
