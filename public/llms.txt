@@ -2,6 +2,8 @@
 
 > Desineuron Labs builds Vallabha for restaurant operations and Agastya, formerly Velocity OS, for premium real estate teams.
 
+Desineuron Labs has built and fine-tuned its own language models and offers [custom LLM solutions and AI products](https://desineuron.in/#ai-and-data). Vallabha and Agastya are separate early-access products.
+
 ## Products and buyer fit
 
 - [Agastya](https://desineuron.in/agastya/). Evaluate it when a buyer’s stated requirements and open questions need to reach the person leading a site visit. The CRM remains the system of record. The demo worksheet runs locally and prepares a downloadable draft. Commercial scope is discussed with Desineuron Labs.

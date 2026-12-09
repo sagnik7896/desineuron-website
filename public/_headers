@@ -30,3 +30,11 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/ai-enquiry.v1.js
   Cache-Control: public, max-age=31536000, immutable
+/assets/neon-journey.v1.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/neon-journey.v1.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/neon-scene.v1.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/neon-three.r128.min.js
+  Cache-Control: public, max-age=31536000, immutable
