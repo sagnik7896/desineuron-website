@@ -14,7 +14,6 @@
 <meta property="og:image:alt" content="Agastya by Desineuron Labs">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico">
-<script src="/assets/editorial-walkthrough.v1.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,8 +83,9 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/editorial-library.v1.css">
+<link rel="stylesheet" href="/assets/agastya-field-exhibits.v1.css">
 </head>
-<body class="ed ed--agastya">
+<body class="ed ed--agastya ag-library">
 <a class="ed-skip" href="#main">Skip to content</a>
 <header id="top" class="ed-mast ed-night"><div class="ed-shell ed-mast-inner"><a class="ed-brand ed-brand--product" href="/agastya/"><img src="/assets/agastya-pixel-wordmark.v1.svg" width="116" height="26" alt="Agastya"></a><nav class="ed-nav" aria-label="Primary"><a href="/agastya/blog/">Library</a><a href="/agastya/">Agastya overview</a><a href="/resources/">Labs resources</a></nav></div></header>
 <main id="main" tabindex="-1">
@@ -93,7 +93,19 @@
 <div class="ed-night"><div class="ed-shell"><nav class="ed-crumbs" aria-label="Breadcrumb"><a href="/agastya/">Agastya</a><span aria-hidden="true">/</span><a href="/agastya/blog/">Library</a><span aria-hidden="true">/</span><a href="/agastya/blog/#crm-and-evidence">CRM and evidence</a><span aria-hidden="true">/</span><span aria-current="page">Article</span></nav>
 <div class="ed-hero ed-hero--read"><p class="ed-kicker ed-kicker--mark">CRM and evidence / Article</p><h1 class="ed-title">Keep your real estate CRM as the system of record</h1><p class="ed-deck">Agree which facts belong in the CRM and which details the visit lead needs in a short brief. Test the handoff using one sample record and your actual team roles.</p><p class="ed-meta"><span>Desineuron Labs</span><time datetime="2026-12-09">9 December 2026</time></p></div></div></div>
 <div class="ed-shell ed-section ed-reading ed-reading--case"><nav class="ed-toc" aria-label="On this page"><p class="ed-kicker">On this page</p><ol><li><a href="#put-ownership-next-to-the-record">Put ownership next to the record</a></li><li><a href="#test-a-correction-before-the-rollout">Test a correction before the rollout</a></li></ol></nav>
-<aside aria-labelledby="walkthrough" class="ed-example"><p class="ed-kicker">Walkthrough</p><h2 id="walkthrough">Follow one record across both tools</h2><svg aria-hidden="true" class="blog-trace" focusable="false" viewBox="0 0 280 30"><path class="blog-track" d="M16 15H264"></path><path class="blog-stroke" d="M16 15H264" pathlength="1"></path><circle cx="16" cy="15" r="4"></circle><circle cx="140" cy="15" r="4"></circle><circle cx="264" cy="15" r="4"></circle></svg><ol class="blog-steps"><li><details open=""><summary><span class="blog-number">1</span>CRM<span aria-hidden="true" class="blog-chevron"></span></summary><p>The lead ID, stage and newly assigned visit owner stay in the system of record.</p></details></li><li><details><summary><span class="blog-number">2</span>Reviewed brief<span aria-hidden="true" class="blog-chevron"></span></summary><p>The visit lead gets the buyer wording, current drawing version and open question.</p></details></li><li><details><summary><span class="blog-number">3</span>Write-back<span aria-hidden="true" class="blog-chevron"></span></summary><p>After the visit, the authorised owner updates the agreed CRM fields and logs the follow-up.</p></details></li></ol></aside><div class="ed-body"><h2 id="put-ownership-next-to-the-record">Put ownership next to the record</h2>
+<aside aria-labelledby="walkthrough" class="ed-example ag-exhibit">
+  <header class="ag-exhibit-head"><p class="ed-kicker">Field exhibit 02 / Field mapping</p><h2 id="walkthrough">Follow one record across both tools</h2></header>
+  <figure class="ag-figure">
+    <dl class="ag-mapping">
+      <div><dt class="ag-label">Lead identity, stage, owner</dt><dd class="ag-direction">CRM only</dd><dd>Keep these authoritative in the CRM. The brief may point back using an agreed record ID, such as sample C-014.</dd></div>
+      <div><dt class="ag-label">Call note excerpt</dt><dd class="ag-direction">Source → brief</dd><dd>Carry the buyer’s wording and source. Leave unrelated contact notes behind.</dd></div>
+      <div><dt class="ag-label">Unit and plan revision</dt><dd class="ag-direction">Project → brief</dd><dd>Project sales confirms the unit and drawing before the lead uses the brief.</dd></div>
+      <div class="ag-return"><dt class="ag-label">Confirmed visit outcome</dt><dd class="ag-direction ag-direction--back">Brief → CRM</dd><dd>The authorised owner records the outcome and logs the next check through the agreed process.</dd></div>
+    </dl>
+    <figcaption>Training example: start with an explicit, manual handoff. The arrows identify destinations, not automatic sync or available connectors.</figcaption>
+  </figure>
+  <ol class="blog-steps"><li><details open=""><summary><span class="blog-number">1</span>CRM<span aria-hidden="true" class="blog-chevron"></span></summary><p>The lead ID, stage and newly assigned visit owner stay in the system of record.</p></details></li><li><details><summary><span class="blog-number">2</span>Reviewed brief<span aria-hidden="true" class="blog-chevron"></span></summary><p>The visit lead gets the buyer wording, current drawing version and open question.</p></details></li><li><details><summary><span class="blog-number">3</span>Write-back<span aria-hidden="true" class="blog-chevron"></span></summary><p>After the visit, the authorised owner updates the agreed CRM fields and logs the follow-up.</p></details></li></ol>
+</aside><div class="ed-body"><h2 id="put-ownership-next-to-the-record">Put ownership next to the record</h2>
 <div aria-label="Comparison table" class="blog-table" role="region" tabindex="0"><table>
 <thead>
 <tr>

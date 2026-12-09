@@ -14,7 +14,6 @@
 <meta property="og:image:alt" content="Agastya by Desineuron Labs">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico">
-<script src="/assets/editorial-walkthrough.v1.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,8 +83,9 @@
 }
 </script>
 <link rel="stylesheet" href="/assets/editorial-library.v1.css">
+<link rel="stylesheet" href="/assets/agastya-field-exhibits.v1.css">
 </head>
-<body class="ed ed--agastya">
+<body class="ed ed--agastya ag-library">
 <a class="ed-skip" href="#main">Skip to content</a>
 <header id="top" class="ed-mast ed-night"><div class="ed-shell ed-mast-inner"><a class="ed-brand ed-brand--product" href="/agastya/"><img src="/assets/agastya-pixel-wordmark.v1.svg" width="116" height="26" alt="Agastya"></a><nav class="ed-nav" aria-label="Primary"><a href="/agastya/blog/">Library</a><a href="/agastya/">Agastya overview</a><a href="/resources/">Labs resources</a></nav></div></header>
 <main id="main" tabindex="-1">
@@ -93,7 +93,30 @@
 <div class="ed-night"><div class="ed-shell"><nav class="ed-crumbs" aria-label="Breadcrumb"><a href="/agastya/">Agastya</a><span aria-hidden="true">/</span><a href="/agastya/blog/">Library</a><span aria-hidden="true">/</span><a href="/agastya/blog/#site-visit-handoffs">Site-visit handoffs</a><span aria-hidden="true">/</span><span aria-current="page">Article</span></nav>
 <div class="ed-hero ed-hero--read"><p class="ed-kicker ed-kicker--mark">Site-visit handoffs / Article</p><h1 class="ed-title">Own the open questions after a real estate site visit</h1><p class="ed-deck">Follow up on the exact questions that were still open after the tour. Give each answer a source, an owner and a date the buyer can rely on.</p><p class="ed-meta"><span>Desineuron Labs</span><time datetime="2026-12-09">9 December 2026</time></p></div></div></div>
 <div class="ed-shell ed-section ed-reading ed-reading--case"><nav class="ed-toc" aria-label="On this page"><p class="ed-kicker">On this page</p><ol><li><a href="#give-each-question-its-own-status">Give each question its own status</a></li><li><a href="#write-the-follow-up-around-an-actual-resolution">Write the follow-up around an actual resolution</a></li></ol></nav>
-<aside aria-labelledby="walkthrough" class="ed-example"><p class="ed-kicker">Walkthrough</p><h2 id="walkthrough">Track a single unresolved item</h2><svg aria-hidden="true" class="blog-trace" focusable="false" viewBox="0 0 280 30"><path class="blog-track" d="M16 15H264"></path><path class="blog-stroke" d="M16 15H264" pathlength="1"></path><circle cx="16" cy="15" r="4"></circle><circle cx="140" cy="15" r="4"></circle><circle cx="264" cy="15" r="4"></circle></svg><ol class="blog-steps"><li><details open=""><summary><span class="blog-number">1</span>Open<span aria-hidden="true" class="blog-chevron"></span></summary><p>Buyer asks for the enclosed room’s partition specification. Name the responsible team and due date.</p></details></li><li><details><summary><span class="blog-number">2</span>Inspected<span aria-hidden="true" class="blog-chevron"></span></summary><p>Visit lead records the room and observation conditions without inferring the specification.</p></details></li><li><details><summary><span class="blog-number">3</span>Verified<span aria-hidden="true" class="blog-chevron"></span></summary><p>Project team confirms the reference and revision. The CRM owner records the verified outcome for follow-up.</p></details></li></ol></aside><div class="ed-body"><h2 id="give-each-question-its-own-status">Give each question its own status</h2>
+<aside aria-labelledby="walkthrough" class="ed-example ag-exhibit">
+  <header class="ag-exhibit-head"><p class="ed-kicker">Field exhibit 12 / Follow-up ticket</p><h2 id="walkthrough">Track a single unresolved item</h2></header>
+  <figure class="ag-figure">
+    <div class="ag-case">
+      <div><span class="ag-label">Question Q-07 / Unit C study</span><p class="ag-quote">“What is the study partition specification?”</p>
+        <ol class="ag-state-trail" role="list">
+          <li><strong>Open:</strong> Buyer asked during the tour.</li>
+          <li><strong>Inspected, current:</strong> Lead noted the room and the door position. No specification was confirmed.</li>
+          <li><strong>Verified, pending:</strong> Requires a dated, revisioned specification that matches the unit.</li>
+        </ol>
+      </div>
+      <div class="ag-case-stub">
+        <span class="ag-label">Current status</span><b class="ag-stamp">Inspected</b>
+        <dl>
+          <div><dt class="ag-label">Evidence owner</dt><dd>Project technical team</dd></div>
+          <div><dt class="ag-label">Buyer update</dt><dd>Visit lead, by <time datetime="2026-12-15">15 December</time> in this example, even if the answer is still pending.</dd></div>
+          <div><dt class="ag-label">CRM write-back</dt><dd>CRM owner logs the verified source and outcome.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <figcaption>Training ticket: an observed condition can move an item to inspected. Only the matching source lets the team mark it verified.</figcaption>
+  </figure>
+  <ol class="blog-steps"><li><details open=""><summary><span class="blog-number">1</span>Open<span aria-hidden="true" class="blog-chevron"></span></summary><p>Buyer asks for the enclosed room’s partition specification. Name the responsible team and due date.</p></details></li><li><details><summary><span class="blog-number">2</span>Inspected<span aria-hidden="true" class="blog-chevron"></span></summary><p>Visit lead records the room and observation conditions without inferring the specification.</p></details></li><li><details><summary><span class="blog-number">3</span>Verified<span aria-hidden="true" class="blog-chevron"></span></summary><p>Project team confirms the reference and revision. The CRM owner records the verified outcome for follow-up.</p></details></li></ol>
+</aside><div class="ed-body"><h2 id="give-each-question-its-own-status">Give each question its own status</h2>
 <p>Separate what the lead observed on site from what still needs a project or engineering response. If the buyer asked about an enclosed work room, the visit lead can record the observed conditions and route a question about the partition specification to the responsible technical team.</p>
 <p>Use three states: open, inspected, and verified with the source recorded. Attach the question to the property and unit actually visited. Set an expected follow-up date and record who will tell the buyer if the answer takes longer.</p>
 <h2 id="write-the-follow-up-around-an-actual-resolution">Write the follow-up around an actual resolution</h2>

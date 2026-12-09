@@ -24,3 +24,5 @@
   Cache-Control: public, max-age=31536000, immutable
 /assets/editorial-walkthrough.v1.js
   Cache-Control: public, max-age=31536000, immutable
+/assets/agastya-field-exhibits.v1.css
+  Cache-Control: public, max-age=31536000, immutable
