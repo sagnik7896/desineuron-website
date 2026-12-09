@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request a custom AI project | Desineuron Labs</title>
+  <meta name="description" content="Send Desineuron Labs a project brief for a custom AI product, a custom LLM or model fine-tuning.">
+  <link rel="canonical" href="https://desineuron.in/custom-ai/">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/editorial-library.v1.css">
+  <link rel="stylesheet" href="/assets/ai-enquiry.v1.css">
+  <script src="/assets/ai-enquiry.v1.js" defer></script>
+</head>
+<body class="ed ed--labs">
+  <a class="ed-skip" href="#main">Skip to content</a>
+  <header class="ed-mast ed-night">
+    <div class="ed-shell ed-mast-inner ai-shell">
+      <a class="ed-brand" href="/">
+        <img src="/assets/labs-monogram.v1.svg" width="34" height="23" alt="">
+        <span>Desineuron <span>Labs</span></span>
+      </a>
+      <a class="ai-back" href="/#ai-and-data"><span aria-hidden="true">←</span> AI &amp; Data</a>
+    </div>
+  </header>
+  <main class="ed-shell ai-shell ai-layout" id="main" tabindex="-1">
+    <article class="ai-intro" aria-labelledby="ai-title">
+      <p class="ed-kicker ed-kicker--mark">AI &amp; Data / Enquiries</p>
+      <h1 id="ai-title">Request a custom AI project</h1>
+      <p class="ai-deck">Talk to Desineuron Labs about a custom AI product, a custom LLM or fine-tuning a model.</p>
+    </article>
+    <section class="ai-panel" aria-labelledby="ai-brief-title">
+      <h2 id="ai-brief-title">Project brief</h2>
+      <form id="ai-enquiry" method="post" action="/api/ai-enquiry" autocomplete="off" hidden>
+        <fieldset class="ai-fields" id="ai-fields" disabled>
+          <fieldset class="ai-services">
+            <legend>What do you need?</legend>
+            <div class="ai-options">
+              <label><input type="radio" name="service" value="custom-ai" required> <span>Custom AI product</span></label>
+              <label><input type="radio" name="service" value="custom-llm" required> <span>Custom LLM</span></label>
+              <label><input type="radio" name="service" value="fine-tuning" required> <span>Fine-tuning</span></label>
+            </div>
+          </fieldset>
+          <div class="ai-field">
+            <label for="ai-email">Reply email</label>
+            <input id="ai-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+          </div>
+          <div class="ai-field">
+            <label for="ai-message">Short project brief</label>
+            <p class="ai-help" id="ai-message-help">Describe the task and what a useful result would look like. Leave out sensitive information. Use 10–2,000 characters.</p>
+            <textarea id="ai-message" name="message" rows="5" minlength="10" maxlength="2000" aria-describedby="ai-message-help" required></textarea>
+          </div>
+          <div hidden>
+            <label for="ai-website">Leave this field blank</label>
+            <input id="ai-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+        </fieldset>
+        <button id="ai-send" type="submit" disabled>Send enquiry <span aria-hidden="true">↗</span></button>
+      </form>
+      <p id="ai-status" class="ai-status" role="status" aria-atomic="true" tabindex="-1"></p>
+      <div id="ai-email-option" class="ai-direct">
+        <p id="ai-email-note">Email us the service you’re interested in and a short project brief. Leave out sensitive information.</p>
+        <a href="mailto:sagnik@desineuron.in"><span class="ai-mail-icon" aria-hidden="true">↗</span> <span>sagnik@desineuron.in</span></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
